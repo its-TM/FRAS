@@ -5,3 +5,7 @@ numpy
 pandas
 git+https://github.com/ageitgey/face_recognition_models
 setuptools
+psycopg2-binary
+python-dotenv
+supabase
+PyJWT
